@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "likert-scale-scorer"
+version = "1.0.0"
+description = "Score Likert questionnaires in plain Python: reverse coding, item and subscale means, Cronbach's alpha."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ahmed Abou Elezz" }]
+keywords = ["likert", "questionnaire", "cronbach", "reliability", "research", "arabic"]
+
+[project.scripts]
+likert-score = "likert_scale_scorer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["likert_scale_scorer*"]
